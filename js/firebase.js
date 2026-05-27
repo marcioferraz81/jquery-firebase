@@ -1,13 +1,15 @@
 const firebaseConfig = {
-  apiKey: "AIzaSyB4hcia7rqfa_BcG5nG2ZQp9uK_Kp_ATpk",
-  authDomain: "dsams-66058.firebaseapp.com",
-  databaseURL: "https://dsams-66058-default-rtdb.firebaseio.com",
-  projectId: "dsams-66058",
-  storageBucket: "dsams-66058.firebasestorage.app",
-  messagingSenderId: "337495572529",
-  appId: "1:337495572529:web:15a4baedd9107a8ad29510",
-  measurementId: "G-M1ZZT4C0PM"
+  apiKey: "AIzaSyDpQqlT6vDyk81AcWcSdvg8EbNt8v9GO5Y",
+  authDomain: "jquery-firebase-43e2d.firebaseapp.com",
+  databaseURL: "https://jquery-firebase-43e2d-default-rtdb.firebaseio.com",
+  projectId: "jquery-firebase-43e2d",
+  storageBucket: "jquery-firebase-43e2d.firebasestorage.app",
+  messagingSenderId: "875097785373",
+  appId: "1:875097785373:web:da0a99dd4f15c242d832f4",
+  measurementId: "G-VYFHQXG9JZ"
 };
+
+//conta: aulaskodular2026tw
 
 firebase.initializeApp(firebaseConfig);
 const db = firebase.database();
